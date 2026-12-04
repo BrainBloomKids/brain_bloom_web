@@ -3,6 +3,8 @@ import SectionCard from '../ui/SectionCard';
 import Button from '../ui/Button';
 import Input from '../ui/Input';
 import Form from '../ui/Form';
+import List from '../ui/List';
+import ListItem from '../ui/ListItem';
 
 const Home = () => {
   return (
@@ -56,28 +58,13 @@ const Home = () => {
       </SectionCard>
 
       <SectionCard color="mint" title="Core Values">
-        <ul className="space-y-2 text-left mx-auto w-fit md:px-20 md:py-10">
-          <li className="grid grid-cols-1 lg:grid-cols-[18rem_1fr] gap-x-3 gap-y-2">
-            <span className="text-lg sm:text-xl lg:text-2xl max-w-2xl font-semibold whitespace-nowrap">Innovation with Purpose:</span>
-            <span className="text-lg sm:text-xl lg:text-2xl max-w-2xl mx-auto text-gray-800">We combine cutting-edge science with creative design to make tools that truly help.</span>
-          </li>
-          <li className="grid grid-cols-1 lg:grid-cols-[18rem_1fr] gap-x-4 gap-y-2">
-            <span className="text-lg sm:text-xl lg:text-2xl max-w-2xl font-semibold whitespace-nowrap">Empowerment:</span>
-            <span className="text-lg sm:text-xl lg:text-2xl max-w-2xl mx-auto text-gray-800">We believe children with ADHD deserve resources that build their strengths and confidence.</span>
-          </li>
-          <li className="grid grid-cols-1 lg:grid-cols-[18rem_1fr] gap-x-4 gap-y-2">
-            <span className="text-lg sm:text-xl lg:text-2xl max-w-2xl font-semibold whitespace-nowrap">Accessibility:</span>
-            <span className="text-lg sm:text-xl lg:text-2xl max-w-2xl mx-auto text-gray-800">Our tools are designed to be affordable, inclusive, and easy for families and educators to use.</span>
-          </li>
-          <li className="grid grid-cols-1 lg:grid-cols-[18rem_1fr] gap-x-4 gap-y-2">
-            <span className="text-lg sm:text-xl lg:text-2xl max-w-2xl font-semibold whitespace-nowrap">Collaboration:</span>
-            <span className="text-lg sm:text-xl lg:text-2xl max-w-2xl mx-auto text-gray-800">We work hand-in-hand with scientists, educators, parents, and youth to shape everything we create.</span>
-          </li>
-          <li className="grid grid-cols-1 lg:grid-cols-[18rem_1fr] gap-x-4 gap-y-2">
-            <span className="text-lg sm:text-xl lg:text-2xl max-w-2xl font-semibold whitespace-nowrap">Evidence & Integrity:</span>
-            <span className="text-lg sm:text-xl lg:text-2xl max-w-2xl mx-auto text-gray-800">Every game and application is rooted in solid research and ethical practices.</span>
-          </li>
-        </ul>
+        <List>
+          <ListItem label="Innovation with Purpose:" description="We combine cutting-edge science with creative design to make tools that truly help." />
+          <ListItem label="Empowerment:" description="We believe children with ADHD deserve resources that build their strengths and confidence." />
+          <ListItem label="Accessibility:" description="Our tools are designed to be affordable, inclusive, and easy for families and educators to use." />
+          <ListItem label="Collaboration:" description="We work hand-in-hand with scientists, educators, parents, and youth to shape everything we create." />
+          <ListItem label="Evidence & Integrity:" description="Every game and application is rooted in solid research and ethical practices." />
+        </List>
       </SectionCard>
 
     </section>
