@@ -7,19 +7,19 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="bg-mint-100 text-white p-4 flex justify-between items-end overflow-x-hidden">
+    <header className="bg-mint-100 dark:bg-gray-900 text-white p-4 flex justify-between items-end overflow-x-hidden">
       
       {/* Logo + Title */}
       <div className="flex items-end">
         <img src={Logo} alt="Brain Bloom Logo" className="w-[50px] h-[50px] sm:w-[70px] sm:h-[70px]" />
-        <h1 className="text-4xl mb-1.5 lg:text-5xl font-brand text-mint-900 md:ml-2 sm:mb-3">
+        <h1 className="text-4xl mb-1.5 lg:text-5xl font-brand text-mint-900 dark:text-mint-400 md:ml-2 sm:mb-3">
           BrainBloomKids
         </h1>
       </div>
 
       {/* Hamburger */}
       <button
-        className="md:hidden text-purple-900 text-4xl mr-4 mb-1 sm:mb-3 sm:text-5xl"
+        className="md:hidden text-purple-900 dark:text-purple-300 text-4xl mr-4 mb-1 sm:mb-3 sm:text-5xl"
         onClick={() => setOpen(true)}
       >
         ☰
@@ -31,8 +31,8 @@ export default function Header() {
           to="/"
           className={({ isActive }) =>
             `text-3xl lg:text-4xl font-brand ${
-              isActive ? "text-purple-900" : "text-mint-900"
-            } hover:text-mint-800`
+              isActive ? "text-purple-900 dark:text-purple-300" : "text-mint-900 dark:text-mint-400"
+            } hover:text-mint-800 dark:hover:text-mint-300`
           }
         >
           Home
@@ -41,9 +41,9 @@ export default function Header() {
         <NavLink
           to="/about"
           className={({ isActive }) =>
-            `text-3xl lg:text-4xl  font-brand ${
-              isActive ? "text-purple-900" : "text-mint-900"
-            } hover:text-mint-800`
+            `text-3xl lg:text-4xl font-brand ${
+              isActive ? "text-purple-900 dark:text-purple-300" : "text-mint-900 dark:text-mint-400"
+            } hover:text-mint-800 dark:hover:text-mint-300`
           }
         >
           About
@@ -57,7 +57,7 @@ export default function Header() {
       {/* Mobile Sidebar */}
       {open && (
         <div className="fixed inset-0 bg-black/40 backdrop-blur-sm md:hidden">
-          <div className="absolute left-0 top-0 h-full w-64 bg-mint-700 shadow-xl p-6 flex flex-col gap-6">
+          <div className="absolute left-0 top-0 h-full w-64 bg-mint-700 dark:bg-gray-800 shadow-xl p-6 flex flex-col gap-6">
             <button
               className="text-3xl text-mint-900 self-end hover:text-mint-700"
               onClick={() => setOpen(false)}

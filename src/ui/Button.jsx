@@ -1,5 +1,5 @@
 const variantMap = {
-  green: "bg-mint-900 hover:bg-mint-700 active:bg-mint-700 text-white",
+  green: "bg-mint-900 dark:bg-mint-800 hover:bg-mint-700 dark:hover:bg-mint-700 active:bg-mint-700 text-white",
   purple: "bg-purple hover:bg-purple-400 active:bg-purple-400 text-white",
 };
 
