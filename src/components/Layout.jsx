@@ -1,6 +1,5 @@
-import { Outlet, NavLink } from 'react-router-dom';
+import { Outlet } from 'react-router-dom';
 import Header from './Header';
-import Logo from '../assets/logo.png';
 
 const Layout = () => {
   return (
@@ -8,8 +7,8 @@ const Layout = () => {
 
       <Header />
 
-      <main className="flex-grow bg-ivory-200">
-        <div className=" mx-auto pt-5 md:pt-7">
+      <main className="flex-grow bg-ivory-200 flex flex-col">
+        <div className="flex-1 mx-auto w-full pt-5 md:pt-7 bg-purple-200">
           <Outlet />
         </div>
       </main>
