@@ -1,6 +1,8 @@
 import LearningBlocks from '../assets/learningBlocks.svg';
 import SectionCard from '../ui/SectionCard';
 import Button from '../ui/Button';
+import Input from '../ui/Input';
+import Form from '../ui/Form';
 
 const Home = () => {
   return (
@@ -13,26 +15,13 @@ const Home = () => {
       </SectionCard>
 
       <SectionCard color="yellow" title="Be the First to Play & Learn">
-        <div className="flex flex-col w-full h-auto mx-auto gap-6">
-          <form
-            action="https://buttondown.com/api/emails/embed-subscribe/brainbloomkids"
-            method="post"
-            target="popupwindow"
-            className="flex flex-col gap-2 max-w-4xl mx-auto"
-          >
-            <span className="text-lg sm:text-xl lg:text-2xl max-w-2xl mx-auto text-gray-800">
-              At BrainBloomKids, innovation never stops. We are excited to share our journey of creating tools that empower youth to reach their full potential. Sign up for our newsletter to stay in the loop on app releases, development milestones, and ways you can get involved in our mission.
-            </span>
-            <input
-              type="email"
-              name="email"
-              placeholder="Your email"
-              required
-              className="border p-3 rounded text-black"
-            />
-            <Button label="Subscribe" type="submit" />
-          </form>
-        </div>
+        <Form action="https://buttondown.com/api/emails/embed-subscribe/brainbloomkids" target="popupwindow">
+          <span className="text-lg sm:text-xl lg:text-2xl max-w-2xl mx-auto text-gray-800">
+            At BrainBloomKids, innovation never stops. We are excited to share our journey of creating tools that empower youth to reach their full potential. Sign up for our newsletter to stay in the loop on app releases, development milestones, and ways you can get involved in our mission.
+          </span>
+          <Input type="email" name="email" placeholder="Your email" required />
+          <Button label="Subscribe" type="submit" />
+        </Form>
       </SectionCard>
 
       <SectionCard color="mint" title="What is BrainBloomKids?">
