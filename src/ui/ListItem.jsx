@@ -1,8 +1,8 @@
 const ListItem = ({ label, description }) => {
   return (
-    <li className="grid grid-cols-1 lg:grid-cols-[18rem_1fr] gap-x-3 gap-y-2">
-      <span className="text-lg sm:text-xl lg:text-2xl font-semibold whitespace-nowrap">{label}</span>
-      <span className="text-lg sm:text-xl lg:text-2xl mx-auto text-gray-800 dark:text-gray-200">{description}</span>
+    <li className="grid grid-cols-1 lg:grid-cols-[14rem_1fr] gap-x-4 gap-y-1">
+      <span className="text-lg sm:text-xl lg:text-2xl font-semibold ">{label}</span>
+      <span className="text-lg sm:text-xl lg:text-2xl min-w-0 text-gray-800 dark:text-gray-200">{description}</span>
     </li>
   );
 };
