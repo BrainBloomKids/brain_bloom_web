@@ -1,5 +1,6 @@
 import LearningBlocks from '../assets/learningBlocks.svg';
 import SectionCard from '../ui/SectionCard';
+import Button from '../ui/Button';
 
 const Home = () => {
   return (
@@ -29,9 +30,7 @@ const Home = () => {
               required
               className="border p-3 rounded text-black"
             />
-            <button type="submit" className="bg-mint-900 text-white px-6 py-3 rounded font-semibold">
-              Subscribe
-            </button>
+            <Button label="Subscribe" type="submit" />
           </form>
         </div>
       </SectionCard>
@@ -58,19 +57,13 @@ const Home = () => {
       </SectionCard>
 
       <SectionCard color="purple" title="Support Our Mission">
-        <div className="flex flex-col gap-2 max-w-4xl mx-auto">
-          <p className="text-lg sm:text-xl lg:text-2xl max-w-2xl mx-auto text-gray-800 text-center">
-            Your donation helps us build free, neuroscience-based games and tools for children with ADHD. Every contribution makes a difference.
-          </p>
-          <a
-            href="https://secure.givelively.org/donate/brainbloomkids/help-kids-with-adhd-learn-through-play"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="bg-mint-900 text-white px-6 py-3 rounded font-semibold text-center"
-          >
-            Donate Now
-          </a>
-        </div>
+        <p className="text-lg sm:text-xl lg:text-2xl max-w-2xl mx-auto text-gray-800 text-center">
+          Your donation helps us build free, neuroscience-based games and tools for children with ADHD. Every contribution makes a difference.
+        </p>
+        <Button
+          label="Donate Now"
+          href="https://secure.givelively.org/donate/brainbloomkids/help-kids-with-adhd-learn-through-play"
+        />
       </SectionCard>
 
       <SectionCard color="mint" title="Core Values">

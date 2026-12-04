@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import Logo from '../assets/logo.webp';
+import Button from '../ui/Button';
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -48,14 +49,9 @@ export default function Header() {
           About
         </NavLink>
 
-        <a
-          href="https://secure.givelively.org/donate/brainbloomkids/help-kids-with-adhd-learn-through-play"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="bg-mint-900 text-white px-5 py-3 rounded hover:opacity-90 transition-opacity font-semibold text-center mt-3"
-        >
-          Donate
-        </a>
+        <div className="mt-3">
+          <Button label="Donate" href="https://secure.givelively.org/donate/brainbloomkids/help-kids-with-adhd-learn-through-play" fullWidth={false} />
+        </div>
       </nav>
 
       {/* Mobile Sidebar */}
@@ -93,15 +89,7 @@ export default function Header() {
               About
             </NavLink>
 
-            <a
-              href="https://secure.givelively.org/donate/brainbloomkids/help-kids-with-adhd-learn-through-play"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-2xl font-brand bg-purple text-white px-5 py-2 rounded-lg hover:opacity-90 transition-opacity text-center"
-              onClick={() => setOpen(false)}
-            >
-              Donate
-            </a>
+            <Button label="Donate" href="https://secure.givelively.org/donate/brainbloomkids/help-kids-with-adhd-learn-through-play" variant="purple"  />
           </div>
         </div>
       )}
