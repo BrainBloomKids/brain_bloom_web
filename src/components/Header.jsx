@@ -89,7 +89,7 @@ export default function Header() {
               About
             </NavLink>
 
-            <Button label="Donate" href="https://secure.givelively.org/donate/brainbloomkids/help-kids-with-adhd-learn-through-play" variant="purple"  />
+            <Button label="Donate" href="https://secure.givelively.org/donate/brainbloomkids/help-kids-with-adhd-learn-through-play" variant="purple" />
           </div>
         </div>
       )}
