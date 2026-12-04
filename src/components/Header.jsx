@@ -12,7 +12,7 @@ export default function Header() {
       {/* Logo + Title */}
       <div className="flex items-end">
         <img src={Logo} alt="Brain Bloom Logo" className="w-[50px] h-[50px] sm:w-[70px] sm:h-[70px]" />
-        <h1 className="text-3xl mb-1.5 sm:text-5xl font-brand text-mint-900 md:ml-2 sm:mb-3">
+        <h1 className="text-4xl mb-1.5 lg:text-5xl font-brand text-mint-900 md:ml-2 sm:mb-3">
           BrainBloomKids
         </h1>
       </div>
@@ -30,7 +30,7 @@ export default function Header() {
         <NavLink
           to="/"
           className={({ isActive }) =>
-            `text-4xl font-brand ${
+            `text-3xl lg:text-4xl font-brand ${
               isActive ? "text-purple-900" : "text-mint-900"
             } hover:text-mint-800`
           }
@@ -41,7 +41,7 @@ export default function Header() {
         <NavLink
           to="/about"
           className={({ isActive }) =>
-            `text-4xl  font-brand ${
+            `text-3xl lg:text-4xl  font-brand ${
               isActive ? "text-purple-900" : "text-mint-900"
             } hover:text-mint-800`
           }

@@ -8,7 +8,7 @@ const Layout = () => {
       <Header />
 
       <main className="flex-grow bg-ivory-200 flex flex-col">
-        <div className="flex-1 mx-auto w-full pt-5 md:pt-7 bg-purple-200">
+        <div className="flex-1 mx-auto w-full pt-5 md:pt-7 bg-ivory-500">
           <Outlet />
         </div>
       </main>
